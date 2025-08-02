@@ -1,0 +1,17 @@
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 3.5px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #000000;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background:#f3f3f3 ; /* Tailwind blue-500 */
+    border-radius: 10px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background:rgb(3, 153, 3) ; /* Tailwind blue-600 */
+  }
